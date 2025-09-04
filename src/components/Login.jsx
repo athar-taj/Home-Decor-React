@@ -1,6 +1,6 @@
 import React, { useState, useContext } from "react";
 import { AuthContext } from "../context/AuthContext";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom"; // ✅ Import Link
 import { useDispatch } from "react-redux";
 import { addToCart } from "../redux/cartSlice";
 
@@ -13,50 +13,54 @@ const LoginPage = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-
-    // ✅ login success
     setUser({ email });
-
-    // ✅ if product was waiting, add to cart now
     if (pendingProduct) {
       dispatch(addToCart(pendingProduct));
       setPendingProduct(null);
     }
-
     navigate("/");
   };
 
   return (
-    <div className="login-body">
-      <div className="login-container">
-        <h2 className="login-heading">Welcome Back</h2>
+    <div className="login-body d-flex justify-content-center align-items-center vh-100">
+      <div
+        className="card shadow p-4 login-container"
+        style={{ maxWidth: "400px", width: "100%" }}
+      >
+        <h2 className="text-center mb-4">Welcome Back</h2>
         <form onSubmit={handleSubmit}>
-          <div className="input-group">
-            <label htmlFor="email" className="login-label">Email</label>
+          <div className="mb-3">
+            <label htmlFor="email" className="form-label">Email</label>
             <input
               type="email"
               id="email"
+              className="form-control"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="Enter your email"
               required
-              className="login-input"
             />
           </div>
-          <div className="input-group">
-            <label htmlFor="password" className="login-label">Password</label>
+          <div className="mb-3">
+            <label htmlFor="password" className="form-label">Password</label>
             <input
               type="password"
               id="password"
+              className="form-control"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="Enter your password"
               required
-              className="login-input"
             />
           </div>
-          <button type="submit" className="login-btn">Log In</button>
+          <button type="submit" className="btn btn-dark w-100">Log In</button>
         </form>
+
+        <div className="text-center mt-3">
+          <Link to="/" className="text-decoration-none fw-semibold text-black">
+            ← Go to Home
+          </Link>
+        </div>
       </div>
     </div>
   );

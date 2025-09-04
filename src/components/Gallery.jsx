@@ -6,7 +6,6 @@ import Navbar from "./Navbar";
 import Footer from "./Footer";
 import { AuthContext } from "../context/AuthContext";
 
-// products
 import product1 from "../assets/product1.png";
 import product2 from "../assets/product2.png";
 import product3 from "../assets/product3.png";
@@ -37,7 +36,6 @@ const Gallery = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    // simulate network loading delay
     const timer = setTimeout(() => setLoading(false), 1500);
     return () => clearTimeout(timer);
   }, []);
@@ -52,46 +50,47 @@ const Gallery = () => {
   };
 
   return (
-    <>
-      <Navbar />
-      <section className="home-section" style={{ marginBottom: "350px" }}>
-        <h1 className="main-heading">Gallery</h1>
+  <div className="gallery-page">
+    <Navbar />
 
-        {loading ? (
-          // Loader
-          <div className="loader-container">
-            <div className="spinner"></div>
-            <p>Loading products...</p>
-          </div>
-        ) : (
-          // Gallery after loading
-          <div className="gallery-container">
-            <div className="gallery-grid">
-              {products.map((product) => (
-                <div key={product.id} className="gallery-card">
-                  <img
-                    src={product.image}
-                    alt={product.name}
-                    className="gallery-img"
-                  />
-                  <div className="overlay">
-                    <button
-                      className="gallery-btn"
-                      onClick={() => handleAddToCart(product)}
-                    >
-                      Add to Cart
-                    </button>
-                    <button className="gallery-btn">♡ Wishlist</button>
-                  </div>
+    <section className="home-section gallery-section">
+      <h1 className="main-heading text-center mb-4">Gallery</h1>
+
+      {loading ? (
+        <div className="loader-container">
+          <div className="spinner"></div>
+          <p>Loading products...</p>
+        </div>
+      ) : (
+        <div className="container">
+          <div className="gallery-grid">
+            {products.map((product) => (
+              <div key={product.id} className="gallery-card position-relative">
+                <img
+                  src={product.image}
+                  alt={product.name}
+                  className="gallery-img img-fluid"
+                />
+                <div className="overlay d-flex flex-column justify-content-center align-items-center">
+                  <button
+                    className="gallery-btn mb-2"
+                    onClick={() => handleAddToCart(product)}
+                  >
+                    Add to Cart
+                  </button>
+                  <button className="gallery-btn">♡ Wishlist</button>
                 </div>
-              ))}
-            </div>
+              </div>
+            ))}
           </div>
-        )}
-      </section>
-      <Footer />
-    </>
-  );
+        </div>
+      )}
+    </section>
+
+    <Footer />
+  </div>
+);
+
 };
 
 export default Gallery;

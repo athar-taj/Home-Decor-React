@@ -55,7 +55,7 @@ const Cart = () => {
               ))}
             </div>
             <div className="cart-footer">
-              <button className="clear-btn" onClick={() => dispatch(clearCart())}>
+              <button className="btn btn-outline-danger" onClick={() => dispatch(clearCart())}>
                 Clear Cart
               </button>
             </div>
