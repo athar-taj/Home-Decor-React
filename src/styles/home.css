@@ -1,0 +1,64 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.navbar {
+    padding-left: 9%;
+}
+
+.navbar-brand img {
+    height: 48px;
+    width: 177px;
+}
+
+.nav-link {
+    font-weight: 600;
+}
+
+.home-section {
+    padding: 20px;
+}
+
+.main-heading {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.card {
+    border: none;
+}
+
+.home-btn {
+    height: 50px;
+    border-radius: 4px;
+}
+
+.service-section h1 {
+    font-weight: 600;
+}
+
+.info-section {
+    margin-top: 40px;
+}
+
+.newsletter {
+    margin-top: 90px;
+    text-align: center;
+}
+
+.footer {
+    margin-top: 70px;
+    padding-left: 100px;
+}
+
+.footer h1 {
+    line-height: 70px;
+}
+
+.footer ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer li {
+    margin: 10px 0;
+}

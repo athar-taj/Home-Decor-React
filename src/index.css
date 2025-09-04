@@ -1,13 +1,441 @@
 body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+    background-color:#ffffff;
+    font-family: 'Montserrat';
+}
+.logo{
+ font-size: 30px;
+}
+.home-section{
+    margin-top: 40px;
+    height: 100vh;
+    width: 100%;
+    padding-left: 7%;
+    padding-right: 7%;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.service-section{
+    margin-top: 40px;
+    height: 250px;
+    width: 90%;
+    padding-left: 5%;
+
+}
+.service-section h1{
+    font-size: 50px;
+    margin-bottom: 50px;
+}
+
+.info-section{
+    margin-top: 200px;
+    height: auto;
+    width: 90%;
+    padding-left: 5%;
+
+}
+.main-heading{
+    font-size: 70px;
+    font-weight: 500;
+}
+.down-arrow{
+    background-color: black;
+    height: 60px;
+    width: 70px;
+    position: absolute;
+    bottom: 0%;
+    right: 9%;
+    z-index: 1;
+    border: none;
+}
+
+.down-arrow img{
+    height: 40px;
+    width: 40px;
+    object-fit: cover;
+}
+.home-btn{
+    background-color: black;
+    height: 65px;
+    width: 180px;
+    color: aliceblue;
+    font-weight: 500;
+    font-size: 20px;
+    justify-content: center;
+    border: none;
+    border-radius: 4px;
+}
+.no-def{
+    text-decoration: none;
+    list-style: none;
+    margin-top: 50px;
+}
+
+.no-def li{
+    float: left;
+    margin: 20px;
+    color: gray;
+}
+.no-def li h4{
+    font-size: 50px;
+    font-weight: 400;
+}
+.no-def li label{
+    font-size: 15px;
+}
+.icon-div{
+    padding: 12px;
+    background-color: rgb(224, 224, 236);
+    border-radius: 100%;
+    height: 50px;
+    width: 50px;
+}
+
+.newsletter{
+    height: 300px;
+    width: 45%;
+    z-index: 1;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.newsletter h4{
+    font-size: 30px;
+}
+.center{
+    text-align: center;
+}
+
+.input-container {
+    position: relative;
+    width: 100%;
+    max-width: 550px;
+    margin-top: 100px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+  
+  #textInput {
+    width: 100%;
+    padding-right: 40px; /* Leave space for the clear button */
+    padding: 10px;
+    border: none;
+    height: 60px;
+  }
+  
+  #emailBtn {
+    position: absolute;
+    top: 42%;
+    right: 5px;
+    transform: translateY(-50%);
+    background-color: #050505;
+    color: white;
+    border: none;
+    cursor: pointer;
+    height: 60px;
+    width: 150px;
+    z-index: 1;
+    border-radius: 4px;
+  }
+  
+  footer{
+    height: 400px;
+    width: 100%;
+    background-color: #050505;
+    color: #D1D1D1;
+    z-index: 0;
+  }
+  footer li {
+    list-style: none;
+    line-height: 40px;
+  }
+
+.over-div{
+    z-index: 1;
+    height: 400px;
+    width: auto;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 28%;
+    left: 12%;
+  }
+.sub-over-div{
+    margin: 20px;
+    background-color: black;
+    height: 400px;
+    width: 450px;
+    z-index: 2;
+    float: left; 
+    padding: 20px;
+    color: aliceblue;
+}
+
+.profile {
+    height: 60px;
+    width: 60px;
+    border-radius: 100%;
+    object-fit: cover;
+}
+
+.social{
+    height: 40px;
+    width: 40px;
+    padding:15px ;
+    margin: 15px;
+    background-color: #313131;
+}
+.side-btn{
+    height: 60px;
+    width: 60px;
+    background-color:#F1F1F1;
+    margin-top: 30px;
+    margin-right: 25px;
+    border: none;
+}
+
+.nav-item
+{
+    font-size: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+}
+
+.login-body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url('https://thedecorkart.com/cdn/shop/articles/Modernising_Your_Living_Space_with_Contemporary_Ceiling_Light_Designs.jpg?v=1715624332');
+    background-size: cover;
+    background-position: center;
+    color: #333;
+}
+
+.login-container {
+    background-color: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(2px);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    width: 400px;
+    text-align: center;
+}
+
+.login-heading {
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.login-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 400;
+}
+
+.login-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #000;
+    color: #fff;
+    border: 1px solid #000;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 700;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+
+.main-heading {
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 20px 0;
+  text-align: start;
+}
+
+
+.gallery-container {
+  padding: 30px;
+}
+
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px;
+}
+
+.gallery-card {
+  position: relative;
+  height: 280px;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+
+.gallery-card:hover {
+  transform: scale(1.03);
+}
+
+.gallery-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(20, 20, 20, 0.5); 
+  backdrop-filter: blur(3px); 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gallery-card:hover .overlay {
+  opacity: 1;
+}
+
+
+.gallery-btn {
+  background: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.gallery-btn:hover {
+  background: #ddd;
+  transform: scale(1.05);
+}
+
+
+@media (max-width: 992px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr); 
+  }
+}
+
+@media (max-width: 576px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Empty cart message */
+.empty-cart {
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+  margin-top: 20px;
+}
+
+/* Reuse gallery styles but tweak for cart */
+.cart-card {
+  position: relative;
+}
+
+.cart-overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 15px;
+  text-align: center;
+  color: white;
+  border-radius: 10px;
+}
+
+.cart-btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.cart-footer {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.clear-btn {
+  background: rgb(251, 14, 14);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: rgb(132, 44, 44);
+}
+
+.cart-dot {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  height: 10px;
+  width: 10px;
+  background-color: rgb(147, 141, 141);
+  border-radius: 50%;
+}
+
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+}
+
+.spinner {
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #060606;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+  margin-bottom: 10px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
 }
